@@ -143,4 +143,4 @@ MIT. See [LICENSE](LICENSE). Models, llama.cpp and stable-diffusion.cpp have the
 
 ## Author
 
-Shakaib Arsalan · [shakaib.tech](https://shakaib.tech) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan)
+Shakaib Arsalan · [shakaib.dev](https://shakaib.dev) · [LinkedIn](https://www.linkedin.com/in/shakaib-arsalan)
